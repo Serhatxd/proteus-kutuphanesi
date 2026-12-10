@@ -1,0 +1,27 @@
+# Proteus Parça Kütüphanesi
+
+Proteus 8 için hazır parça sembolleri. Kütüphane dosyasını indirip Proteus'a kurduktan sonra
+parçayı **P** (Pick Devices) ile arayıp kendi projenize ekleyebilirsiniz.
+
+| Parça | Proteus'ta arama | Klasör |
+|---|---|---|
+| ESP32-WROOM-32 DevKit (30 pin) | `ESP32-DEVKIT` | [parcalar/esp32-devkit-30](parcalar/esp32-devkit-30/) |
+
+## Kurulum
+
+1. **İndirin:** Parçanın klasörüne girin, `.LIB` dosyasına tıklayın, sağ üstteki
+   **Download raw file** (indir) düğmesine basın. Tüm parçalar için: **Code → Download ZIP**.
+2. Proteus'u kapatın.
+3. `.LIB` dosyasını Proteus'un kütüphane klasörüne kopyalayın (yönetici izni isteyebilir):
+   - Genelde: `C:\Program Files (x86)\Labcenter Electronics\Proteus 8 Professional\DATA\LIBRARY\`
+   - Bazı kurulumlarda: `C:\ProgramData\Labcenter Electronics\Proteus 8 Professional\LIBRARY\`
+4. Proteus'u açın, şemada **P** tuşuna basın, parçanın adını yazın (örn. `ESP32-DEVKIT`), **OK**.
+
+> Proteus 8.17 ile hazırlandı. Proteus 8 sürümlerinde çalışması beklenir; Proteus 7'de açılmaz.
+> Parçalar yalnız şema çizimi içindir: simülasyon modeli ve PCB kılıfı yoktur.
+
+Kütüphanelerde antet, yazar adı veya proje bilgisi yoktur; parça sizin projenize sizin antedinizle girer.
+
+## Lisans
+
+Serbest kullanım (public domain) — bkz. [LICENSE](LICENSE).
