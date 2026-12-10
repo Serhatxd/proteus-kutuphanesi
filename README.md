@@ -21,6 +21,14 @@ parçayı **P** (Pick Devices) ile arayıp kendi projenize ekleyebilirsiniz.
 > Proteus 8.17 ile hazırlandı. Proteus 8 sürümlerinde çalışması beklenir; Proteus 7'de açılmaz.
 > Parçalar yalnız şema çizimi içindir: simülasyon modeli ve PCB kılıfı yoktur.
 
+## English
+
+Free schematic symbols for **Proteus 8 (ISIS)** that are missing from the built-in libraries:
+**ESP32 DevKit (30-pin)** and **NRF24L01** module. Download the `.LIB` files from the
+[latest release](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest), copy them into
+`...\Proteus 8 Professional\DATA\LIBRARY\`, restart Proteus, press **P** (Pick Devices) and search
+`ESP32-DEVKIT` or `NRF24L01`.
+
 ## Lisans
 
 Serbest kullanım (public domain) — bkz. [LICENSE](LICENSE).

@@ -1,23 +1,21 @@
-# Proteus ESP32 DevKit Kütüphanesi
+# ESP32 DevKit (30 pin)
 
 Proteus 8 için **ESP32-WROOM-32 DevKit (30 pin)** şema sembolü.
 Pin adları kart üzerindeki yazılarla aynıdır (D2, D4, D5, D18 …).
 
 ![ESP32-DEVKIT-30 sembolü](sembol.jpg)
 
-> Sadece şema çizimi içindir. Proteus'ta klasik ESP32 için simülasyon modeli olmadığından
-> bu parçaya kod yüklenip simüle edilemez. PCB kılıfı (footprint) yoktur.
+> Sadece şema çizimi içindir: simülasyon modeli ve PCB kılıfı yoktur.
 
 ## Kurulum
 
-1. Proteus'u kapatın.
-2. `ESP32.LIB` dosyasını Proteus'un kütüphane klasörüne kopyalayın:
-   `C:\Program Files (x86)\Labcenter Electronics\Proteus 8 Professional\DATA\LIBRARY\`
-   (Yönetici izni isteyebilir.)
-3. Proteus'u açın, şemada **P** tuşuna basın, **ESP32-DEVKIT** yazın.
-4. **ESP32-DEVKIT-30** parçasını seçip **OK** deyin.
+1. `ESP32.LIB` dosyasını indirin: [doğrudan indir](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest/download/ESP32.LIB)
+2. Proteus'u kapatın, dosyayı `...\Proteus 8 Professional\DATA\LIBRARY\` klasörüne kopyalayın.
+3. Proteus'u açın, **P** tuşuna basın, **ESP32-DEVKIT** yazın, **ESP32-DEVKIT-30** parçasını seçin.
 
 ## Pinler
+
+Sol sıra 1–15, sağ sıra 16–30 (kartın üstten görünüşü).
 
 | Pin | Ad | | Pin | Ad |
 |---|---|---|---|---|
@@ -37,17 +35,11 @@ Pin adları kart üzerindeki yazılarla aynıdır (D2, D4, D5, D18 …).
 | 14 | GND | | 17 | GND |
 | 15 | VIN | | 16 | 3V3 |
 
-Sol sıra 1–15, sağ sıra 16–30 (kartın üstten görünüşü).
-
 ---
 
-### English
-
-Proteus 8 schematic symbol for the **ESP32-WROOM-32 DevKit (30-pin)**, with board-style pin names (D2, D4, D5 …).
-Schematic only: no simulation model, no PCB footprint.
-
-**Install:** close Proteus, copy `ESP32.LIB` into `...\Proteus 8 Professional\DATA\LIBRARY\`, reopen Proteus,
-press **P** and search **ESP32-DEVKIT**.
+**English:** Proteus 8 schematic symbol for the ESP32-WROOM-32 DevKit (30-pin) with board-style pin names.
+Download `ESP32.LIB`, copy it into `...\Proteus 8 Professional\DATA\LIBRARY\`, restart Proteus,
+press **P** and search **ESP32-DEVKIT**. Schematic only (no simulation model, no PCB footprint).
 
 ## Lisans
 
