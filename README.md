@@ -6,6 +6,7 @@ parçayı **P** (Pick Devices) ile arayıp kendi projenize ekleyebilirsiniz.
 | Parça | Proteus'ta arama | Klasör |
 |---|---|---|
 | ESP32-WROOM-32 DevKit (30 pin) | `ESP32-DEVKIT` | [parcalar/esp32-devkit-30](parcalar/esp32-devkit-30/) |
+| NRF24L01 2.4 GHz modül (8 pin) | `NRF24L01` | [parcalar/nrf24l01](parcalar/nrf24l01/) |
 
 ## Kurulum
 
