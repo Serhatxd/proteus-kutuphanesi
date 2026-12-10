@@ -9,6 +9,8 @@ Pin adları kart üzerindeki yazılarla aynıdır (D2, D4, D5, D18 …).
 
 ## Kurulum
 
+> Tüm parçaları tek dosyada indirmek için: [proteus-kutuphanesi.zip](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest/download/proteus-kutuphanesi.zip)
+
 1. İki dosyayı da indirin:
    - Sembol: [ESP32.LIB](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest/download/ESP32.LIB)
    - PCB kılıfı: [ESP32-PKG.LIB](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest/download/ESP32-PKG.LIB)

@@ -8,6 +8,8 @@ Proteus 8 için **nRF24L01 2.4 GHz kablosuz modül (8 pin)** şema sembolü ve P
 
 ## Kurulum
 
+> Tüm parçaları tek dosyada indirmek için: [proteus-kutuphanesi.zip](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest/download/proteus-kutuphanesi.zip)
+
 1. İki dosyayı da indirin:
    - Sembol: [NRF24L01.LIB](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest/download/NRF24L01.LIB)
    - PCB kılıfı: [NRF24L01-PKG.LIB](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest/download/NRF24L01-PKG.LIB)

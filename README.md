@@ -10,10 +10,11 @@ kurduktan sonra parçayı **P** (Pick Devices) ile arayıp kendi projenize ekley
 
 ## Kurulum
 
-1. **İndirin:** Sağ taraftaki **Releases** bölümünden en son sürümü açın ve parçanın iki `.LIB`
-   dosyasını indirin (sembol + kılıf, örn. `ESP32.LIB` ve `ESP32-PKG.LIB`). Doğrudan link: [son sürüm](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest)
-2. Proteus'u kapatın.
-3. İki `.LIB` dosyasını da Proteus'un kütüphane klasörüne kopyalayın (yönetici izni isteyebilir):
+1. **İndirin:** Tüm parçalar tek dosyada:
+   **[proteus-kutuphanesi.zip](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest/download/proteus-kutuphanesi.zip)**
+   (Yalnız bir parça istiyorsanız parçanın klasöründeki linklerden iki `.LIB` dosyasını ayrı ayrı indirebilirsiniz.)
+2. Proteus'u kapatın, ZIP'i bir klasöre çıkarın.
+3. İçindeki tüm `.LIB` dosyalarını Proteus'un kütüphane klasörüne kopyalayın (yönetici izni isteyebilir):
    - Genelde: `C:\Program Files (x86)\Labcenter Electronics\Proteus 8 Professional\DATA\LIBRARY\`
    - Bazı kurulumlarda: `C:\ProgramData\Labcenter Electronics\Proteus 8 Professional\LIBRARY\`
 4. Proteus'u açın, şemada **P** tuşuna basın, parçanın adını yazın (örn. `ESP32-DEVKIT`), **OK**.
@@ -25,9 +26,9 @@ kurduktan sonra parçayı **P** (Pick Devices) ile arayıp kendi projenize ekley
 ## English
 
 Free schematic symbols with PCB footprints for **Proteus 8** that are missing from the built-in
-libraries: **ESP32 DevKit (30-pin)** and **NRF24L01** module. Download both `.LIB` files of a part
-(symbol + `-PKG` footprint) from the
-[latest release](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest), copy them into
+libraries: **ESP32 DevKit (30-pin)** and **NRF24L01** module. Download
+[proteus-kutuphanesi.zip](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest/download/proteus-kutuphanesi.zip)
+(all parts), extract it and copy all `.LIB` files into
 `...\Proteus 8 Professional\DATA\LIBRARY\`, restart Proteus, press **P** (Pick Devices) and search
 `ESP32-DEVKIT` or `NRF24L01`.
 
