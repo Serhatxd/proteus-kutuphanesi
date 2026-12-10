@@ -9,8 +9,8 @@ parçayı **P** (Pick Devices) ile arayıp kendi projenize ekleyebilirsiniz.
 
 ## Kurulum
 
-1. **İndirin:** Parçanın klasörüne girin, `.LIB` dosyasına tıklayın, sağ üstteki
-   **Download raw file** (indir) düğmesine basın. Tüm parçalar için: **Code → Download ZIP**.
+1. **İndirin:** Sağ taraftaki **Releases** bölümünden en son sürümü açın ve parçanın `.LIB`
+   dosyasına tıklayın. Doğrudan link: [son sürüm](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest)
 2. Proteus'u kapatın.
 3. `.LIB` dosyasını Proteus'un kütüphane klasörüne kopyalayın (yönetici izni isteyebilir):
    - Genelde: `C:\Program Files (x86)\Labcenter Electronics\Proteus 8 Professional\DATA\LIBRARY\`
