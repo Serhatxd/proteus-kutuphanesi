@@ -8,12 +8,8 @@ Proteus 8 için **nRF24L01 2.4 GHz kablosuz modül (8 pin)** şema sembolü ve P
 
 ## Kurulum
 
-> Tüm parçaları tek dosyada indirmek için: [proteus-kutuphanesi.zip](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest/download/proteus-kutuphanesi.zip)
-
-1. İki dosyayı da indirin:
-   - Sembol: [NRF24L01.LIB](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest/download/NRF24L01.LIB)
-   - PCB kılıfı: [NRF24L01-PKG.LIB](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest/download/NRF24L01-PKG.LIB)
-2. Proteus'u kapatın, iki dosyayı da `...\Proteus 8 Professional\DATA\LIBRARY\` klasörüne kopyalayın.
+1. İndirin: **[nrf24l01.zip](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest/download/nrf24l01.zip)** (içinde `NRF24L01.LIB` sembol ve `NRF24L01-PKG.LIB` PCB kılıfı)
+2. Proteus'u kapatın, ZIP'i çıkarın, iki `.LIB` dosyasını da `...\Proteus 8 Professional\DATA\LIBRARY\` klasörüne kopyalayın.
 3. Proteus'u açın, **P** tuşuna basın, **NRF24L01** yazın, **NRF24L01-MODULE** parçasını seçin.
 
 ## Pinler
@@ -41,8 +37,8 @@ Proteus 8 için **nRF24L01 2.4 GHz kablosuz modül (8 pin)** şema sembolü ve P
 ---
 
 **English:** Proteus 8 schematic symbol for the nRF24L01 2.4 GHz wireless module (8-pin).
-Download `NRF24L01.LIB`, copy it into `...\Proteus 8 Professional\DATA\LIBRARY\`, restart Proteus,
-press **P** and search **NRF24L01**. VCC is 3.3 V. Also copy `NRF24L01-PKG.LIB` for the PCB footprint
+Download `nrf24l01.zip`, copy both `.LIB` files into `...\Proteus 8 Professional\DATA\LIBRARY\`, restart Proteus,
+press **P** and search **NRF24L01**. VCC is 3.3 V. The PCB footprint is in `NRF24L01-PKG.LIB`
 (2×4, 2.54 mm, pad numbers match the module pins). No simulation model.
 
 ## Lisans

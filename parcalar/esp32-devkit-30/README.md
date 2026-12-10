@@ -9,12 +9,8 @@ Pin adları kart üzerindeki yazılarla aynıdır (D2, D4, D5, D18 …).
 
 ## Kurulum
 
-> Tüm parçaları tek dosyada indirmek için: [proteus-kutuphanesi.zip](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest/download/proteus-kutuphanesi.zip)
-
-1. İki dosyayı da indirin:
-   - Sembol: [ESP32.LIB](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest/download/ESP32.LIB)
-   - PCB kılıfı: [ESP32-PKG.LIB](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest/download/ESP32-PKG.LIB)
-2. Proteus'u kapatın, iki dosyayı da `...\Proteus 8 Professional\DATA\LIBRARY\` klasörüne kopyalayın.
+1. İndirin: **[esp32-devkit-30.zip](https://github.com/Serhatxd/proteus-kutuphanesi/releases/latest/download/esp32-devkit-30.zip)** (içinde `ESP32.LIB` sembol ve `ESP32-PKG.LIB` PCB kılıfı)
+2. Proteus'u kapatın, ZIP'i çıkarın, iki `.LIB` dosyasını da `...\Proteus 8 Professional\DATA\LIBRARY\` klasörüne kopyalayın.
 3. Proteus'u açın, **P** tuşuna basın, **ESP32-DEVKIT** yazın, **ESP32-DEVKIT-30** parçasını seçin.
 
 ## Pinler
@@ -52,8 +48,8 @@ Sol sıra 1–15, sağ sıra 16–30 (kartın üstten görünüşü).
 ---
 
 **English:** Proteus 8 schematic symbol for the ESP32-WROOM-32 DevKit (30-pin) with board-style pin names.
-Download `ESP32.LIB`, copy it into `...\Proteus 8 Professional\DATA\LIBRARY\`, restart Proteus,
-press **P** and search **ESP32-DEVKIT**. Also copy `ESP32-PKG.LIB` for the PCB footprint
+Download `esp32-devkit-30.zip`, copy both `.LIB` files into `...\Proteus 8 Professional\DATA\LIBRARY\`, restart Proteus,
+press **P** and search **ESP32-DEVKIT**. The PCB footprint is in `ESP32-PKG.LIB`
 (2×15, 2.54 mm pitch, 25.4 mm row spacing, 1.0 mm drill). No simulation model. Measure your board first:
 some clones use a different row spacing.
 
