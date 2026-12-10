@@ -21,8 +21,6 @@ parçayı **P** (Pick Devices) ile arayıp kendi projenize ekleyebilirsiniz.
 > Proteus 8.17 ile hazırlandı. Proteus 8 sürümlerinde çalışması beklenir; Proteus 7'de açılmaz.
 > Parçalar yalnız şema çizimi içindir: simülasyon modeli ve PCB kılıfı yoktur.
 
-Kütüphanelerde antet, yazar adı veya proje bilgisi yoktur; parça sizin projenize sizin antedinizle girer.
-
 ## Lisans
 
 Serbest kullanım (public domain) — bkz. [LICENSE](LICENSE).
